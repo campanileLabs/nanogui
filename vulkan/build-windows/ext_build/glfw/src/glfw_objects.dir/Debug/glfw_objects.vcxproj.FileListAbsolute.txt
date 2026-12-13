@@ -1,1 +1,0 @@
-E:\SoftwareProjects\User_Interface\nanogui\build-windows\ext_build\glfw\src\glfw_objects.dir\Debug\glfw_objects.lib

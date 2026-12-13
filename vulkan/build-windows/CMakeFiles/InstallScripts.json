@@ -1,9 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"E:/SoftwareProjects/User_Interface/nanogui/build-windows/cmake_install.cmake",
-		"E:/SoftwareProjects/User_Interface/nanogui/build-windows/ext_build/glfw/cmake_install.cmake",
-		"E:/SoftwareProjects/User_Interface/nanogui/build-windows/ext_build/glfw/src/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
