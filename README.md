@@ -1,2 +1,2 @@
 # nanogui
-a gpu accelerated gui framework compatible with vulkan
+a gpu accelerated gui framework built on the original nanogui that runs in vulkan
