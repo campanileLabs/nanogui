@@ -1,1 +1,0 @@
-/usr/bin/c++  -Wall -Wextra -stdlib=libc++ -D_LIBCPP_VERSION -O3 -DNDEBUG -arch arm64 -mmacosx-version-min=11.0 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -stdlib=libc++ CMakeFiles/example2.dir/src/example2.cpp.o -o example2  -Wl,-rpath,"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanoguiMTL/build-macos" libnanogui.dylib
