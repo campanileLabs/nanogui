@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-vulkan/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-vulkan/bin/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

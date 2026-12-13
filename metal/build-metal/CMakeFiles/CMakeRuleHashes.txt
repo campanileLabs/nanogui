@@ -1,0 +1,11 @@
+# Hashes of file build rules.
+24bd7e0e086d1d4363155bc622c6892b CMakeFiles/docstrings
+e2f9d621112122664f70b9c35f528fab ext/glfw/src/CMakeFiles/update_mappings
+98847f1dca9ae51400b71472c91638ef nanogui/__init__.py
+9430dfb1ca567587386d375623a5f228 nanogui/formhelper.py
+7d7c6299c34c25f5c201be7acf038b78 nanogui/interop.py
+2951e43bce14cc0377add0fd2c2a40dc nanogui/py.typed
+fc975a0a6b34f07de2f4cb89215eb6b9 nanogui_resources.cpp
+997ab901795b54d7be431c137be9ca81 resources/imageview_fragment.metallib
+5057d3f046f003fc958f5c1a9540b877 resources/imageview_vertex.metallib
+8151733d9ebf15fe45650d8671c452bd src/python/CMakeFiles/nanobind-python-stub

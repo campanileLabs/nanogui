@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanoguiMTL/build-macos/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanoguiMTL/build-macos/ext/glfw/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanoguiMTL/build-macos/ext/glfw/src/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanoguiMTL/build-macos/ext/nativefiledialog-extended/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanoguiMTL/build-macos/ext/nativefiledialog-extended/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

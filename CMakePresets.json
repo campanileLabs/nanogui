@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "metal",
+      "binaryDir": "${sourceDir}/build-metal",
+      "cacheVariables": {
+        "NANOGUI_BACKEND": "Metal",
+        "NANOGUI_SKIP_METAL_SHADER_PRECOMPILATION": "ON"
+      }
+    },
+    {
+      "name": "vulkan",
+      "binaryDir": "${sourceDir}/build-vulkan",
+      "cacheVariables": { "NANOGUI_BACKEND": "Vulkan" }
+    }
+  ],
+  "buildPresets": [
+    { "name": "metal", "configurePreset": "metal", "jobs": 8 },
+    { "name": "vulkan", "configurePreset": "vulkan", "jobs": 8 }
+  ]
+}

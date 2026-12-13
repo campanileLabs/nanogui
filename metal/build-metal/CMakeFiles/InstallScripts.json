@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui-metal/nanogui/build-metal/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui-metal/nanogui/build-metal/ext/glfw/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui-metal/nanogui/build-metal/ext/glfw/src/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui-metal/nanogui/build-metal/ext/nativefiledialog-extended/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui-metal/nanogui/build-metal/ext/nativefiledialog-extended/src/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui-metal/nanogui/build-metal/ext/nanobind/cmake_install.cmake",
+		"/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui-metal/nanogui/build-metal/src/python/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
