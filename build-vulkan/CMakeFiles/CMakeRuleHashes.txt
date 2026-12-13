@@ -1,2 +1,0 @@
-# Hashes of file build rules.
-4a55c815d588588a2614942f30d7add0 bin/nanogui_resources.cpp
