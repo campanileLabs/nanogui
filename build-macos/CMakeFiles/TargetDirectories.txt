@@ -1,0 +1,15 @@
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/nanogui-obj.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/nanogui.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/editorl.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/example1.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/example2.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/example3.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/example4.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/example_icons.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/mkdoc.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/edit_cache.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/rebuild_cache.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/list_install_components.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/install.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/install/local.dir
+/Volumes/Crucial X8/SoftwareProjects/User_Interface/nanogui/build-macos/CMakeFiles/install/strip.dir

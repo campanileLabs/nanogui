@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+ebe815153aa0a4eef16757c1c9ce75a1 CMakeFiles/mkdoc
+ed087b7f0a298cb947724ab9deb8fff1 nanogui_resources.cpp

@@ -1,0 +1,17 @@
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/nanogui-obj.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/nanogui.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/editorl.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/example1.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/example2.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/example3.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/example4.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/example_icons.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/mkdoc.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/INSTALL.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/ALL_BUILD.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/ZERO_CHECK.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/ext_build/glfw/CMakeFiles/INSTALL.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/ext_build/glfw/CMakeFiles/ALL_BUILD.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/ext_build/glfw/src/CMakeFiles/glfw_objects.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/ext_build/glfw/src/CMakeFiles/glfw.dir
+E:/SoftwareProjects/User_Interface/nanogui/build-windows/ext_build/glfw/src/CMakeFiles/INSTALL.dir

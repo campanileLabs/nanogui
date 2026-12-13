@@ -1,0 +1,514 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{4B24B61E-D486-3BD5-8DC4-AB099D9D70A5}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>nanogui-obj</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">nanogui-obj.dir\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">nanogui-obj.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">nanogui-obj</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">nanogui-obj.dir\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">nanogui-obj.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">nanogui-obj</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">nanogui-obj.dir\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">nanogui-obj.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">nanogui-obj</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">nanogui-obj.dir\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">nanogui-obj.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">nanogui-obj</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NANOGUI_BUILD;NVG_BUILD;GLAD_GLAPI_EXPORT;GLAD_GLAPI_EXPORT_BUILD;NANOGUI_VULKAN_BACKEND=1;_CRT_SECURE_NO_WARNINGS;NANOGUI_SHARED;NVG_SHARED;NANOGUI_GLAD;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;NANOGUI_BUILD;NVG_BUILD;GLAD_GLAPI_EXPORT;GLAD_GLAPI_EXPORT_BUILD;NANOGUI_VULKAN_BACKEND=1;_CRT_SECURE_NO_WARNINGS;NANOGUI_SHARED;NVG_SHARED;NANOGUI_GLAD;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NANOGUI_BUILD;NVG_BUILD;GLAD_GLAPI_EXPORT;GLAD_GLAPI_EXPORT_BUILD;NANOGUI_VULKAN_BACKEND=1;_CRT_SECURE_NO_WARNINGS;NANOGUI_SHARED;NVG_SHARED;NANOGUI_GLAD;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NANOGUI_BUILD;NVG_BUILD;GLAD_GLAPI_EXPORT;GLAD_GLAPI_EXPORT_BUILD;NANOGUI_VULKAN_BACKEND=1;_CRT_SECURE_NO_WARNINGS;NANOGUI_SHARED;NVG_SHARED;NANOGUI_GLAD;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <LinkTimeCodeGeneration>true</LinkTimeCodeGeneration>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NANOGUI_BUILD;NVG_BUILD;GLAD_GLAPI_EXPORT;GLAD_GLAPI_EXPORT_BUILD;NANOGUI_VULKAN_BACKEND=1;_CRT_SECURE_NO_WARNINGS;NANOGUI_SHARED;NVG_SHARED;NANOGUI_GLAD;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NANOGUI_BUILD;NVG_BUILD;GLAD_GLAPI_EXPORT;GLAD_GLAPI_EXPORT_BUILD;NANOGUI_VULKAN_BACKEND=1;_CRT_SECURE_NO_WARNINGS;NANOGUI_SHARED;NVG_SHARED;NANOGUI_GLAD;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <LinkTimeCodeGeneration>true</LinkTimeCodeGeneration>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NANOGUI_BUILD;NVG_BUILD;GLAD_GLAPI_EXPORT;GLAD_GLAPI_EXPORT_BUILD;NANOGUI_VULKAN_BACKEND=1;_CRT_SECURE_NO_WARNINGS;NANOGUI_SHARED;NVG_SHARED;NANOGUI_GLAD;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;NANOGUI_BUILD;NVG_BUILD;GLAD_GLAPI_EXPORT;GLAD_GLAPI_EXPORT_BUILD;NANOGUI_VULKAN_BACKEND=1;_CRT_SECURE_NO_WARNINGS;NANOGUI_SHARED;NVG_SHARED;NANOGUI_GLAD;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include;C:\VulkanSDK\1.3.275.0\include;E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src;E:\SoftwareProjects\User_Interface\nanogui\include;E:\SoftwareProjects\User_Interface\nanogui\build-windows;E:\SoftwareProjects\User_Interface\nanogui\ext\glfw\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <LinkTimeCodeGeneration>true</LinkTimeCodeGeneration>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\8e6d3990c18804f88416c039bf6881c1\nanogui_resources.cpp.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Running bin2c</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DOUTPUT_C=nanogui_resources.cpp -DOUTPUT_H=nanogui_resources.h -DINPUT_FILES=E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Bold.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Regular.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/entypo.ttf -P E:/SoftwareProjects/User_Interface/nanogui/resources/bin2c.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\SoftwareProjects\User_Interface\nanogui\resources\Roboto-Bold.ttf;E:\SoftwareProjects\User_Interface\nanogui\resources\Roboto-Regular.ttf;E:\SoftwareProjects\User_Interface\nanogui\resources\entypo.ttf;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.cpp;E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Running bin2c</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DOUTPUT_C=nanogui_resources.cpp -DOUTPUT_H=nanogui_resources.h -DINPUT_FILES=E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Bold.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Regular.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/entypo.ttf -P E:/SoftwareProjects/User_Interface/nanogui/resources/bin2c.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\SoftwareProjects\User_Interface\nanogui\resources\Roboto-Bold.ttf;E:\SoftwareProjects\User_Interface\nanogui\resources\Roboto-Regular.ttf;E:\SoftwareProjects\User_Interface\nanogui\resources\entypo.ttf;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.cpp;E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Running bin2c</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DOUTPUT_C=nanogui_resources.cpp -DOUTPUT_H=nanogui_resources.h -DINPUT_FILES=E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Bold.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Regular.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/entypo.ttf -P E:/SoftwareProjects/User_Interface/nanogui/resources/bin2c.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\SoftwareProjects\User_Interface\nanogui\resources\Roboto-Bold.ttf;E:\SoftwareProjects\User_Interface\nanogui\resources\Roboto-Regular.ttf;E:\SoftwareProjects\User_Interface\nanogui\resources\entypo.ttf;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.cpp;E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Running bin2c</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DOUTPUT_C=nanogui_resources.cpp -DOUTPUT_H=nanogui_resources.h -DINPUT_FILES=E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Bold.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Regular.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/entypo.ttf -P E:/SoftwareProjects/User_Interface/nanogui/resources/bin2c.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\SoftwareProjects\User_Interface\nanogui\resources\Roboto-Bold.ttf;E:\SoftwareProjects\User_Interface\nanogui\resources\Roboto-Regular.ttf;E:\SoftwareProjects\User_Interface\nanogui\resources\entypo.ttf;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.cpp;E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.h</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\SoftwareProjects\User_Interface\nanogui\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule E:/SoftwareProjects/User_Interface/nanogui/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/SoftwareProjects/User_Interface/nanogui -BE:/SoftwareProjects/User_Interface/nanogui/build-windows --check-stamp-file E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindVulkan.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeCCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeCXXCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeRCCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule E:/SoftwareProjects/User_Interface/nanogui/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/SoftwareProjects/User_Interface/nanogui -BE:/SoftwareProjects/User_Interface/nanogui/build-windows --check-stamp-file E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindVulkan.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeCCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeCXXCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeRCCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule E:/SoftwareProjects/User_Interface/nanogui/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/SoftwareProjects/User_Interface/nanogui -BE:/SoftwareProjects/User_Interface/nanogui/build-windows --check-stamp-file E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindVulkan.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeCCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeCXXCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeRCCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule E:/SoftwareProjects/User_Interface/nanogui/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/SoftwareProjects/User_Interface/nanogui -BE:/SoftwareProjects/User_Interface/nanogui/build-windows --check-stamp-file E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\FindVulkan.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckFlagCommonConfig.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeCCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeCXXCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeRCCompiler.cmake;E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\4.2.3\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\ext\nanovg\src\nanovg.c">
+      <DisableSpecificWarnings Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">4005;4456;4457;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <DisableSpecificWarnings Condition="'$(Configuration)|$(Platform)'=='Release|x64'">4005;4456;4457;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <DisableSpecificWarnings Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">4005;4456;4457;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <DisableSpecificWarnings Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">4005;4456;4457;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\ext\glad\src\glad.c">
+      <DisableSpecificWarnings Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">4055;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <DisableSpecificWarnings Condition="'$(Configuration)|$(Platform)'=='Release|x64'">4055;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <DisableSpecificWarnings Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">4055;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <DisableSpecificWarnings Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">4055;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include\glad\glad.h" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\ext\glad\include\KHR\khrplatform.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\build-windows\nanogui_resources.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\common.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\common.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\keyboard.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\keyboard.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\widget.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\widget.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\theme.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\theme.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\layout.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\layout.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\screen.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\screen.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\label.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\label.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\window.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\window.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\listbox.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\listbox.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\popup.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\popup.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\meter.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\meter.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\checkbox.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\checkbox.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\spinner.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\spinner.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\separator.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\separator.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\color.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\color.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\switchbox.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\switchbox.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\tolerancebar.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\tolerancebar.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\dropdownbox.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\dropdownbox.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\button.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\button.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\popupbutton.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\popupbutton.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\combobox.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\combobox.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\progressbar.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\progressbar.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\slider.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\slider.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\dial.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\dial.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\messagedialog.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\messagedialog.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\textbox.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\textbox.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\imagepanel.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\imagepanel.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\imageview.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\imageview.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\themebuilder.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\themebuilder.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\treeview.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\treeview.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\treeviewitem.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\treeviewitem.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\vscrollpanel.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\vscrollpanel.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\colorwheel.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\colorwheel.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\colorpicker.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\colorpicker.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\picflow.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\picflow.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\graph.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\graph.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\textarea.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\textarea.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\stackedwidget.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\stackedwidget.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\tabheader.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\tabheader.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\tabwidget.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\tabwidget.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\searchbox.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\searchbox.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\contextmenu.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\contextmenu.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\editworkspace.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\editworkspace.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\editproperties.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\editproperties.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\widgetsfactory.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\widgetsfactory.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\scrollbar.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\scrollbar.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\foldout.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\foldout.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\windowmenu.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\windowmenu.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\ledmatrix.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\ledmatrix.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\table.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\table.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\perfchart.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\perfchart.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\formhelper.h" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\toolbutton.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\toolbutton.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\splitter.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\splitter.cpp" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\serializer\json.h" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\include\nanogui\nanovg_vk.h" />
+    <ClInclude Include="E:\SoftwareProjects\User_Interface\nanogui\src\vulkan\vulkan_util.h" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\vulkan\common_vk.cpp" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\vulkan\shaders_vk.cpp" />
+    <ClCompile Include="E:\SoftwareProjects\User_Interface\nanogui\src\vulkan\gpu_vk.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="E:\SoftwareProjects\User_Interface\nanogui\build-windows\ZERO_CHECK.vcxproj">
+      <Project>{0D1DA293-745F-393F-B1EE-3D4BF27B5EB4}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

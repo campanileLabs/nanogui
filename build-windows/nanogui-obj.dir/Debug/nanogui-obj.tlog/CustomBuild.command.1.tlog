@@ -1,0 +1,20 @@
+^E:\SOFTWAREPROJECTS\USER_INTERFACE\NANOGUI\BUILD-WINDOWS\CMAKEFILES\8E6D3990C18804F88416C039BF6881C1\NANOGUI_RESOURCES.CPP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DOUTPUT_C=nanogui_resources.cpp -DOUTPUT_H=nanogui_resources.h -DINPUT_FILES=E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Bold.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/Roboto-Regular.ttf,E:/SoftwareProjects/User_Interface/nanogui/resources/entypo.ttf -P E:/SoftwareProjects/User_Interface/nanogui/resources/bin2c.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\SOFTWAREPROJECTS\USER_INTERFACE\NANOGUI\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/SoftwareProjects/User_Interface/nanogui -BE:/SoftwareProjects/User_Interface/nanogui/build-windows --check-stamp-file E:/SoftwareProjects/User_Interface/nanogui/build-windows/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

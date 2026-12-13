@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\SoftwareProjects\User_Interface\nanogui\build-windows\CMakeFiles\56ab4f55f87ca082a183eae28a094418\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{FF1E1C5F-C293-3618-A726-2CFC2B0A874A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
