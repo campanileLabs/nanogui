@@ -17,6 +17,7 @@
 
 #include <nanogui/object.h>
 #include <cstdio>
+#include <stdexcept>
 #include <unordered_map>
 
 NAMESPACE_BEGIN(nanogui)

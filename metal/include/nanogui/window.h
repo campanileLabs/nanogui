@@ -91,6 +91,8 @@ protected:
     Widget *m_button_panel;
     bool m_modal;
     bool m_drag;
+    /// Where the header was grabbed, relative to the window's position
+    Vector2i m_drag_grab = Vector2i(0);
     Button *m_popout_button = nullptr;
 };
 

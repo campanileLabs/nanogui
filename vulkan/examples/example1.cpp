@@ -1298,6 +1298,13 @@ int main(int /* argc */, char ** /* argv */)
         nanogui::sample::present_frame(window);
 
 #if NANOGUI_VULKAN_BACKEND
+        /* Dialogs open at any time, so give new ones their button here. */
+        for (auto child : screen.children()) {
+          auto dialog = nanogui::MessageDialog::cast(child);
+          if (dialog && dialog->haveDrawFlag(nanogui::Window::DrawHeader))
+            nanogui::sample::make_popoutable(dialog);
+        }
+
         nanogui::sample::update_popouts(screen, window);
 #endif
 

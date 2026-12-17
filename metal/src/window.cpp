@@ -206,7 +206,7 @@ bool Window::mouse_enter_event(const Vector2i &p, bool enter) {
     return true;
 }
 
-bool Window::mouse_drag_event(const Vector2i &, const Vector2i &rel,
+bool Window::mouse_drag_event(const Vector2i &p, const Vector2i &rel,
                             int button, int /* modifiers */) {
     if (m_drag && (button & (1 << GLFW_MOUSE_BUTTON_1)) != 0) {
         // Without system support, move the native window step by step
@@ -214,6 +214,22 @@ bool Window::mouse_drag_event(const Vector2i &, const Vector2i &rel,
             screen()->move_window(rel);
             return true;
         }
+#if defined(__APPLE__)
+        /* The window is kept inside its parent, so judge by where it would be
+           otherwise, and pop it out once that is a little past the edge */
+        Screen *scr = screen();
+        if (m_parent == scr && m_popout_button && m_popout_button->visible()) {
+            const int slack = 12;
+            Vector2i want = p - m_drag_grab;
+            if (want.x() < -slack || want.y() < -slack ||
+                want.x() + m_size.x() > scr->width() + slack ||
+                want.y() + m_size.y() > scr->height() + slack) {
+                m_drag = false;
+                popout_drag_out(this, m_drag_grab);
+                return true;
+            }
+        }
+#endif
         m_pos += rel;
         m_pos = max(m_pos, Vector2i(0));
         m_pos = min(m_pos, parent()->size() - m_size);
@@ -236,6 +252,7 @@ bool Window::mouse_button_event(const Vector2i &p, int button, bool down, int mo
     }
     if (button == GLFW_MOUSE_BUTTON_1) {
         m_drag = down && (p.y() - m_pos.y()) < m_theme->m_window_header_height;
+        m_drag_grab = p - m_pos;
         return true;
     }
     return false;

@@ -17,7 +17,8 @@ class Window;
 
 namespace sample {
 
-/// Add a title bar button that moves \c window into its own OS window and back
+/// Add a title bar button that moves \c window into its own OS window and back.
+/// Does nothing if \c window already has one.
 void NANOGUI_EXPORT make_popoutable(Window *window);
 
 /// Handle pop-out / close requests and draw the popped out windows. Call once per frame.

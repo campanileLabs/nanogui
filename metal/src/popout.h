@@ -35,4 +35,13 @@ extern void popout_update();
  */
 extern bool popout_drag_window(Screen *screen);
 
+#if defined(__APPLE__)
+/**
+ * Pop out a dialog whose header is being dragged past the edge of the main
+ * window, and let it carry on following the mouse (deferred). \c grab is the
+ * cursor position relative to the dialog.
+ */
+extern void popout_drag_out(Window *window, const Vector2i &grab);
+#endif
+
 NAMESPACE_END(nanogui)

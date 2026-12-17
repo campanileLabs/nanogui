@@ -11,6 +11,7 @@
     BSD-style license that can be found in the LICENSE.txt file.
 */
 
+#include <stdexcept>
 #include <nanogui/theme.h>
 #include <nanovg.h>
 #include <nanogui/entypo.h>

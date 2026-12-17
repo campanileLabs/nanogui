@@ -22,14 +22,17 @@
 
 NAMESPACE_BEGIN(nanogui)
 
-bool popout_drag_window(Screen *screen) {
-    NSEvent *event = [NSApp currentEvent];
-    if (event.type != NSEventTypeLeftMouseDown)
-        return false;
-    [glfwGetCocoaWindow(screen->glfw_window()) performWindowDragWithEvent: event];
-    // The window server takes over, including the release of the button
-    screen->cancel_drag();
-    return true;
+/* The hardware button state. GLFW reports a release as soon as the window that
+   took the press loses focus, so it cannot tell when such a drag ends. */
+bool left_button_down_osx() {
+    return ([NSEvent pressedMouseButtons] & 1) != 0;
+}
+
+/* Keep a window above its owner, so clicking the owner cannot bury it. AppKit
+   also moves it along when the owner is moved. */
+void attach_child_window_osx(GLFWwindow *owner, GLFWwindow *child) {
+    [glfwGetCocoaWindow(owner) addChildWindow: glfwGetCocoaWindow(child)
+                                      ordered: NSWindowAbove];
 }
 
 void chdir_to_bundle_parent() {

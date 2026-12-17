@@ -64,12 +64,17 @@ void pin_content_top_left_osx(void *nswindow) {
     }
 }
 
-/* Let AppKit move the window with the mouse. Call while handling the mouse press;
- * AppKit keeps the release for itself. */
-void begin_window_drag_osx(void *nswindow) {
-    NSEvent *event = [NSApp currentEvent];
-    if (event.type == NSEventTypeLeftMouseDown)
-        [(__bridge NSWindow *) nswindow performWindowDragWithEvent:event];
+/* The hardware button state. GLFW reports a release as soon as the window that
+ * took the press loses focus, so it cannot tell when such a drag ends. */
+bool left_button_down_osx() {
+    return ([NSEvent pressedMouseButtons] & 1) != 0;
+}
+
+/* Keep a window above its owner, so clicking the owner cannot bury it. AppKit
+ * also moves it along when the owner is moved. Undone by closing the child. */
+void attach_child_window_osx(void *nsparent, void *nschild) {
+    [(__bridge NSWindow *) nsparent addChildWindow:(__bridge NSWindow *) nschild
+                                           ordered:NSWindowAbove];
 }
 
 void disable_saved_application_state_osx() {

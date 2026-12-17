@@ -20,6 +20,8 @@
 #    define WIN32_LEAN_AND_MEAN
 #  endif
 #  include <windows.h>
+#  include <dwmapi.h>
+#  pragma comment(lib, "dwmapi.lib")
 #  define GLFW_EXPOSE_NATIVE_WIN32
 #  include <GLFW/glfw3native.h>
 #elif defined(__APPLE__)
@@ -116,11 +118,34 @@ namespace internal
 
   RenderTarget *create_target(GLFWwindow *glfw)
   {
-    const bool transparent = glfwGetWindowAttrib(glfw, GLFW_TRANSPARENT_FRAMEBUFFER);
+    #ifdef GLFW_TRANSPARENT_FRAMEBUFFER
+    bool transparent = glfwGetWindowAttrib(glfw, GLFW_TRANSPARENT_FRAMEBUFFER);
+#else
+    bool transparent = false; // bundled GLFW 3.2 has no transparent framebuffer support
+#endif
     RenderTarget *t = new RenderTarget{ glfw, VK_NULL_HANDLE, {}, false, transparent };
     VkResult res = glfwCreateWindowSurface(instance, glfw, 0, &t->surface);
     if (res != VK_SUCCESS)
       throw std::runtime_error("Could not create a surface for the new window!");
+#if defined(_WIN32)
+    /* GLFW 3.2 has no transparent framebuffers: ask DWM for per-pixel alpha on an
+     * undecorated pop-out and use a pre-multiplied swapchain if the driver has one. */
+    if (!transparent && !glfwGetWindowAttrib(glfw, GLFW_DECORATED)) {
+      VkSurfaceCapabilitiesKHR caps;
+      if (vkGetPhysicalDeviceSurfaceCapabilitiesKHR(device->gpu, t->surface, &caps) == VK_SUCCESS &&
+          (caps.supportedCompositeAlpha & (VK_COMPOSITE_ALPHA_PRE_MULTIPLIED_BIT_KHR |
+                                           VK_COMPOSITE_ALPHA_POST_MULTIPLIED_BIT_KHR))) {
+        DWM_BLURBEHIND bb = {};
+        bb.dwFlags = DWM_BB_ENABLE | DWM_BB_BLURREGION;
+        bb.fEnable = TRUE;
+        bb.hRgnBlur = CreateRectRgn(0, 0, -1, -1); /* empty region: blur nothing, keep alpha */
+        if (SUCCEEDED(DwmEnableBlurBehindWindow(glfwGetWin32Window(glfw), &bb)))
+          t->transparent = transparent = true;
+        if (bb.hRgnBlur)
+          DeleteObject(bb.hRgnBlur);
+      }
+    }
+#endif
     int w = 0, h = 0;
     glfwGetFramebufferSize(glfw, &w, &h);
     t->fb = createFrameBuffers(device, t->surface, queue, w, h, 0, transparent);
@@ -129,6 +154,8 @@ namespace internal
 #endif
     return t;
   }
+
+  bool target_is_transparent(RenderTarget *t) { return t->transparent; }
 
   void destroy_target(RenderTarget *t)
   {
@@ -272,6 +299,7 @@ void sample::clear_frame(const Color& background)
   clear_values[0].color.float32[3] = 1.0f;
   if (internal::fb_transparent)
     clear_values[0].color = {};
+
   clear_values[1].depthStencil.depth = 1.0f;
   clear_values[1].depthStencil.stencil = 0;
 

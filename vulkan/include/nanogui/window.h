@@ -166,6 +166,8 @@ public:
     void setModal(bool modal) { mModal = modal; }
 
     bool isDraggable() const;
+    /// True while the title bar is being dragged with the mouse
+    bool isDraggingHeader() const { return mDrag == dragHeader; }
     Theme::WindowDraggable draggableFlag() const { return mDraggable; }
     void setDraggable(Theme::WindowDraggable flag) { mDraggable = flag; }
 

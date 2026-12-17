@@ -16,6 +16,38 @@ NAMESPACE_BEGIN(nanogui)
 
 extern std::vector<std::pair<GLFWwindow *, Screen *>> __nanogui_screens;
 
+#if defined(__APPLE__)
+extern bool left_button_down_osx(); // darwin.mm
+extern void attach_child_window_osx(GLFWwindow *owner, GLFWwindow *child);
+
+/* A popout being dragged. It is moved here rather than by AppKit, which lags
+   with child windows and cannot take over a drag begun in another window */
+static GLFWwindow *follow_window = nullptr;
+static Vector2i follow_offset(0); // cursor relative to its top left
+
+static Vector2i cursor_in_window(GLFWwindow *window) {
+    double x, y;
+    glfwGetCursorPos(window, &x, &y);
+    return Vector2i((int) x, (int) y);
+}
+
+static void follow_mouse() {
+    if (!follow_window)
+        return;
+    bool open = false;
+    for (auto kv : __nanogui_screens)
+        open |= kv.first == follow_window;
+    if (!open || !left_button_down_osx()) {
+        follow_window = nullptr;
+        return;
+    }
+    Vector2i pos;
+    glfwGetWindowPos(follow_window, &pos[0], &pos[1]);
+    pos += cursor_in_window(follow_window) - follow_offset;
+    glfwSetWindowPos(follow_window, pos.x(), pos.y());
+}
+#endif
+
 /// Gap between a popup button's window and the popup opened next to it
 static constexpr int POPOUT_GAP = 12;
 
@@ -67,7 +99,14 @@ static bool screen_alive(const Screen *screen) {
     return false;
 }
 
-#if !defined(__APPLE__)
+#if defined(__APPLE__)
+bool popout_drag_window(Screen *screen) {
+    follow_window = screen->glfw_window();
+    follow_offset = cursor_in_window(follow_window);
+    screen->cancel_drag();
+    return true;
+}
+#else
 /// Window::mouse_drag_event() moves the window itself
 bool popout_drag_window(Screen *) { return false; }
 #endif
@@ -100,9 +139,10 @@ static void set_window_position(Screen *screen, const Vector2i &pos) {
 }
 
 static void show_popout(PopoutScreen *popout) {
-    /* Deliberately not a child window of the owner: macOS drags child
-       windows with a noticeable lag */
     popout->set_visible(true);
+#if defined(__APPLE__)
+    attach_child_window_osx(popout->owner->glfw_window(), popout->glfw_window());
+#endif
     popout->redraw();
 }
 
@@ -183,6 +223,17 @@ static void request_return(Screen *popout) {
     glfwPostEmptyEvent();
 }
 
+/// Move a dialog into its own window, which is still to be placed and shown
+static PopoutScreen *open_dialog(Screen *owner, Window *window) {
+    std::string caption(window->title());
+    PopoutScreen *popout = create_popout(owner, window, caption);
+    popout->modal = window->modal();
+    Color background = popout->theme()->m_window_fill_focused;
+    background.w() = 1.f;
+    popout->set_background(background);
+    return popout;
+}
+
 void Window::popout() {
     Screen *owner = screen();
     if (!owner || parent() != owner)
@@ -198,13 +249,8 @@ void Window::popout() {
         if (!screen_alive(owner) || owner->child_index(window) < 0)
             return;
 
-        std::string caption(window->title());
         Vector2i inside = window->position();
-        PopoutScreen *popout = create_popout(owner, window, caption);
-        popout->modal = window->modal();
-        Color background = popout->theme()->m_window_fill_focused;
-        background.w() = 1.f;
-        popout->set_background(background);
+        PopoutScreen *popout = open_dialog(owner, window);
 
         // Slightly offset from where it was, so that the move is visible
         set_window_position(popout, window_position(owner) +
@@ -215,6 +261,33 @@ void Window::popout() {
     });
     glfwPostEmptyEvent();
 }
+
+#if defined(__APPLE__)
+void popout_drag_out(Window *window, const Vector2i &grab) {
+    Screen *owner = window->screen();
+    owner->cancel_drag();
+
+    ref<Window> self = window;
+    async([owner, self, grab]() mutable {
+        Window *window = self.get();
+        if (!screen_alive(owner) || owner->child_index(window) < 0 ||
+            !left_button_down_osx())
+            return;
+
+        PopoutScreen *popout = open_dialog(owner, window);
+        // Screen::cursor_pos_callback_event() shifts positions by (1, 2)
+        follow_window = popout->glfw_window();
+        follow_offset = grab + Vector2i(1, 2);
+        set_window_position(popout, window_position(owner) +
+                                    cursor_in_window(owner->glfw_window()) -
+                                    follow_offset);
+        show_popout(popout);
+        window->request_focus();
+        owner->redraw();
+    });
+    glfwPostEmptyEvent();
+}
+#endif
 
 /// Find the popout that hosts \c window, if any
 static PopoutScreen *hosting_popout(const Window *window) {
@@ -321,6 +394,10 @@ static bool update_popup(PopoutScreen *popout) {
 }
 
 void popout_update() {
+#if defined(__APPLE__)
+    follow_mouse();
+#endif
+
     /* Pick out the owners first: destroying a popout unregisters its screen,
        which must not be looked at anymore afterwards */
     std::vector<Screen *> owners;

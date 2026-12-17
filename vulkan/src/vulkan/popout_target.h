@@ -13,6 +13,8 @@ struct RenderTarget;
 
 RenderTarget *create_target(GLFWwindow *window);
 void destroy_target(RenderTarget *target);
+/* True if the window composites with per-pixel alpha (nothing needs masking). */
+bool target_is_transparent(RenderTarget *target);
 /* Call between begin_target and end_target to draw into the target. */
 void begin_target(RenderTarget *target);
 void end_target(RenderTarget *target);
